@@ -2,7 +2,7 @@
 
 **Effective Date:** September 1, 2026 (Last Updated: October 13, 2026)
 
-This Privacy Policy applies to the mobile application **Gamdori** (the "App") and its related website (https://yapyap05.github.io/arcade-gamdori/), developed and operated by Google Play developer **yapyapdol2** (Legal Name: Byungoh Jeoung / Paul Jeoung, hereinafter referred to as the "Developer").
+This Privacy Policy applies to the mobile application **Gamdori** (the "App") and its related website (https://github.com/yapyap05/gamdori/wiki), developed and operated by Google Play developer **yapyapdol2** (Legal Name: Byungoh Jeoung / Paul Jeoung, hereinafter referred to as the "Developer").
 
 The Developer is committed to protecting your privacy and complying with applicable data protection laws and Google Play Developer Program Policies. This document outlines how we collect, use, store, and safeguard your personal information, while clearly identifying the developer entity associated with the Google Play Store listing.
 
